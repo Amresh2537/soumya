@@ -2,10 +2,10 @@
   "name": "@once-ui-system/magic-portfolio",
   "version": "1.3.0",
   "scripts": {
-    "dev": "next dev",
+    "dev": "node init && next dev",
     "export": "next export",
-    "build": "next build",
-    "start": "next start",
+    "build": "node init && next build",
+    "start": "node init && next start",
     "lint": "next lint"
   },
   "dependencies": {
